@@ -1,5 +1,4 @@
 import React from "react";
-import useFadeIn from "../../hooks/useFadeIn";
 
 const features = [
   {
@@ -41,7 +40,6 @@ const features = [
 ];
 
 const WhyChoose = () => {
-  useFadeIn(); // 👈 fade-in animation hook
 
   return (
     <section
@@ -69,7 +67,7 @@ const WhyChoose = () => {
 
         <div className="features-grid">
           {features.map((item, index) => (
-            <div key={index} className="feature-card fade-in">
+            <div key={index} className="feature-card fade-in visible">
               <div className="feature-icon">
                 <i className={`fas ${item.icon}`}></i>
               </div>
